@@ -41,7 +41,7 @@ redirect_from:
 
 ## Certifications
 
-* **Social Survey Analyst, Junior (사회조사분석사 2급)** — Human Resources Development Service of Korea
+* **Survey Analyst, Junior (사회조사분석사 2급)** — Human Resources Development Service of Korea
 
 ## Technical background
 
