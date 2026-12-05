@@ -10,7 +10,7 @@ redirect_from:
 
 <div data-lang="en" markdown="1">
 
-[Download CV (PDF)](/files/Daehee_Han_CV.pdf){: .btn .btn--primary}
+[Download CV (PDF)](/files/Daehee_Han_CV.pdf?v=20261206){: .btn .btn--primary}
 
 ## Education
 
@@ -54,7 +54,7 @@ redirect_from:
 
 <div data-lang="ko" markdown="1">
 
-[이력서 PDF 다운로드](/files/Daehee_Han_CV.pdf){: .btn .btn--primary}
+[이력서 PDF 다운로드](/files/Daehee_Han_CV.pdf?v=20261206){: .btn .btn--primary}
 
 ## 학력
 
