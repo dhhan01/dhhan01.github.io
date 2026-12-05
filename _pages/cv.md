@@ -28,7 +28,6 @@ redirect_from:
 * NeuroAI
 * fMRI foundation models
 * Brain decoding
-* Brain-inspired AI
 
 ## Publication
 
@@ -69,7 +68,6 @@ redirect_from:
 * NeuroAI
 * fMRI foundation models
 * Brain decoding
-* Brain-inspired AI
 
 ## 논문
 

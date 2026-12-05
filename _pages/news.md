@@ -10,7 +10,7 @@ author_profile: true
 
 ### 2027
 
-- Starting the M.S. program in Brain and Cognitive Engineering at Korea University.
+- Started the M.S. program in Brain and Cognitive Engineering at Korea University.
 
 ### 2026
 
@@ -27,7 +27,7 @@ author_profile: true
 
 ### 2027년
 
-- 고려대학교 뇌공학과 석사과정을 시작합니다.
+- 고려대학교 뇌공학과 석사과정을 시작했습니다.
 
 ### 2026년
 
