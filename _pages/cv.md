@@ -15,7 +15,7 @@ redirect_from:
 ## Education
 
 * **Korea University**, M.S. student in Brain and Cognitive Engineering, Mar 2027–Present
-* **Chungbuk National University**, B.A. in Psychology, Mar 2020 - Feb 2027
+* **Chungbuk National University**, B.A. in Psychology, Mar 2020 - Feb 2027 (including military service)
 * **Chungbuk National University**, B.S. in Computer Science, double major, Mar 2020 - Feb 2027
 
 ## Research experience
@@ -59,7 +59,7 @@ redirect_from:
 ## 학력
 
 * **고려대학교**, 뇌공학과 석사과정, 2027년 3월–
-* **충북대학교**, 심리학과 학사, 2020년 3월–2027년 2월
+* **충북대학교**, 심리학과 학사, 2020년 3월–2027년 2월 (군복무 기간 포함)
 * **충북대학교**, 소프트웨어학과 복수전공, 2020년 3월–2027년 2월
 
 ## 연구 경력
