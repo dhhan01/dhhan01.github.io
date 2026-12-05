@@ -1,0 +1,28 @@
+<script type="module" src="{{ base_path }}/assets/js/main.min.js"></script>
+
+<script>
+  (() => {
+    const blocks = document.querySelectorAll('[data-lang]');
+    const button = document.getElementById('language-toggle');
+    if (!blocks.length || !button) return;
+
+    const setLanguage = (language) => {
+      blocks.forEach((block) => {
+        block.hidden = block.dataset.lang !== language;
+      });
+      document.documentElement.lang = language;
+      button.textContent = language === 'en' ? '한국어' : 'English';
+      button.setAttribute('aria-label', language === 'en' ? '한국어로 전환' : 'Switch to English');
+      localStorage.setItem('site-language', language);
+    };
+
+    setLanguage(localStorage.getItem('site-language') === 'ko' ? 'ko' : 'en');
+    button.addEventListener('click', () => {
+      setLanguage(document.documentElement.lang === 'en' ? 'ko' : 'en');
+    });
+  })();
+</script>
+
+{% include analytics.html %}
+
+{% include comments-providers/scripts.html %}
