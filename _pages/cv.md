@@ -28,6 +28,7 @@ redirect_from:
 * NeuroAI
 * fMRI foundation models
 * Brain decoding
+* Deep learning for brain disorders
 
 ## Publication
 
@@ -72,6 +73,7 @@ redirect_from:
 * NeuroAI
 * fMRI foundation models
 * Brain decoding
+* 뇌질환을 위한 딥러닝
 
 ## 논문
 
