@@ -39,6 +39,10 @@ redirect_from:
 
 * Encouragement Award, Undergraduate/Junior Paper Competition, Korea Software Congress (KSC 2025)
 
+## Certifications
+
+* **Social Survey Analyst, Junior (사회조사분석사 2급)** — Human Resources Development Service of Korea
+
 ## Technical background
 
 * Programming: Python, R, C/C++
@@ -78,6 +82,10 @@ redirect_from:
 ## 수상
 
 * 한국소프트웨어종합학술대회(KSC 2025) 대학생·주니어 논문경진대회 장려상
+
+## 자격증
+
+* **사회조사분석사 2급 (Survey Analyst, Junior)** — 한국산업인력공단
 
 ## 기술 역량
 
