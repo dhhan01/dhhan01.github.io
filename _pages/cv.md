@@ -14,9 +14,8 @@ redirect_from:
 
 ## Education
 
-* **Korea University**, M.S. student in Brain and Cognitive Engineering, Mar 2027–Present
-* **Chungbuk National University**, B.A. in Psychology, Mar 2020 - Feb 2027 (including military service)
-* **Chungbuk National University**, B.S. in Computer Science, double major, Mar 2020 - Feb 2027
+* **Korea University**, M.Eng. student in Brain and Cognitive Engineering, Mar 2027–Present
+* **Chungbuk National University**, B.A. in Psychology; double major in Computer Science, Mar 2020 - Feb 2027 (including military service)
 
 ## Research experience
 
@@ -25,10 +24,7 @@ redirect_from:
 
 ## Research interests
 
-* NeuroAI
-* fMRI foundation models
-* Brain decoding
-* Deep learning for brain disorders
+* fMRI foundation models and deep learning for brain disorders
 
 ## Publication
 
@@ -38,7 +34,7 @@ redirect_from:
 
 ## Award
 
-* Encouragement Award, Undergraduate/Junior Paper Competition, Korea Software Congress (KSC 2025)
+* Encouragement Award, Undergraduate Category, 2026 Korea Software Congress Undergraduate/Junior Paper Competition
 
 ## Certifications
 
@@ -60,8 +56,7 @@ redirect_from:
 ## 학력
 
 * **고려대학교**, 뇌공학과 석사과정, 2027년 3월–
-* **충북대학교**, 심리학과 학사, 2020년 3월–2027년 2월 (군복무 기간 포함)
-* **충북대학교**, 소프트웨어학과 복수전공, 2020년 3월–2027년 2월
+* **충북대학교**, 심리학과 학사, 소프트웨어학과 복수전공, 2020년 3월–2027년 2월 (군복무 기간 포함)
 
 ## 연구 경력
 
@@ -70,10 +65,7 @@ redirect_from:
 
 ## 연구 관심 분야
 
-* NeuroAI
-* fMRI foundation models
-* Brain decoding
-* 뇌질환을 위한 딥러닝
+* fMRI foundation models와 뇌질환을 위한 딥러닝
 
 ## 논문
 
@@ -83,7 +75,7 @@ redirect_from:
 
 ## 수상
 
-* 한국소프트웨어종합학술대회(KSC 2025) 대학생·주니어 논문경진대회 장려상
+* 2026 한국소프트웨어종합학술대회 학부생·주니어 논문경진대회 학부생 부문 장려상
 
 ## 자격증
 

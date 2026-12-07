@@ -4,7 +4,7 @@ title_ko: "HMGRL 프레임워크의 초기 임베딩 단계에서 그래프 표�
 collection: publications
 category: conferences
 permalink: /publication/2025-12-01-hmgrl-drug-interaction
-date: 2025-12-01
+date: 2025-12-16
 venue: "Proceedings of the Korea Software Congress (KSC 2025)"
 paperurl: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12577753"
 citation: 'Park, M., Han, D., Ko, J., and Jo, J. (2025). "A Comparative Analysis of Graph Representation Learning Models for the Initial Embedding Stage of the HMGRL Framework in Drug-Drug Interaction Prediction." <i>Proceedings of the Korea Software Congress (KSC 2025)</i>, 1121–1123.'
