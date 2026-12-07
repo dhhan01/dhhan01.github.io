@@ -10,7 +10,7 @@ redirect_from:
 
 <div data-lang="en" markdown="1">
 
-I am a master's student in Brain and Cognitive Engineering at Korea University.<br>
+I am an M.S. student in Brain and Cognitive Engineering at Korea University.<br>
 I previously studied Psychology and double-majored in Computer Science at Chungbuk National University.
 
 I am interested in fMRI foundation models and deep learning for brain disorders.

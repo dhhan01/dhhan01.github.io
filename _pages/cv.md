@@ -14,7 +14,7 @@ redirect_from:
 
 ## Education
 
-* **Korea University**, M.Eng. student in Brain and Cognitive Engineering, Mar 2027–Present
+* **Korea University**, M.S. student in Brain and Cognitive Engineering, Mar 2027–Present
 * **Chungbuk National University**, B.A. in Psychology; double major in Computer Science, Mar 2020 - Feb 2027 (including military service)
 
 ## Research experience

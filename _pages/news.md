@@ -10,7 +10,7 @@ author_profile: true
 
 ### 2027
 
-- Started the M.Eng. program in Brain and Cognitive Engineering at Korea University.
+- Started the M.S. program in Brain and Cognitive Engineering at Korea University.
 
 ### 2026
 
