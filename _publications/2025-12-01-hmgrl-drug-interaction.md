@@ -1,5 +1,5 @@
 ---
-title: "A Comparative Analysis of Graph Representation Learning Models for the Initial Embedding Stage of the HMGRL Framework in Drug-Drug Interaction Prediction"
+title: "HMGRL 프레임워크의 초기 임베딩 단계에서 그래프 표현 학습 모델에 따른 약물-약물 상호작용 예측 성능 비교 분석 (A Comparative Analysis of Graph Representation Learning Models for the Initial Embedding Stage of the HMGRL Framework in Drug-Drug Interaction Prediction)"
 title_ko: "HMGRL 프레임워크의 초기 임베딩 단계에서 그래프 표현 학습 모델에 따른 약물-약물 상호작용 예측 성능 비교 분석"
 collection: publications
 category: conferences
